@@ -65,8 +65,7 @@ export default function Projects() {
           </p>
           <br></br>
           <p className="text-sm md:text-base text-neutral-500 dark:text-neutral-400 leading-relaxed font-light">
-            Note: Some projects may include only selected resources such as a live demo, GitHub repository, or LinkedIn showcase depending on deployment status, privacy, or project type.
-          </p>
+            Note: Project resources (Live Demo, GitHub, LinkedIn) vary by project. Hosted apps may load slowly on the first visit while the backend starts; subsequent use will be smooth.          </p>
         </div>
 
         {/* Dynamic Filtering Tabs & Search Bar */}

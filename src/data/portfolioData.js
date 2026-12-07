@@ -79,6 +79,17 @@ export const portfolioData = {
   },
   projects: [
     {
+      id: "devpulse",
+      title: "DevPulse",
+      description: "A Full-Stack Developer Productivity and Project Management Platform built to streamline project management, task tracking, development time logging, and workflow analytics. Features GitHub integration for repository browsing and project linking, daily developer journals, and insightful productivity dashboards.",
+      image: "/devpulse1.png",
+      tags: ["Full Stack", "React", "TypeScript", "Spring Boot", "Java", "MySQL", "PostgreSQL", "GitHub API"],
+      githubUrl: "https://github.com/Puveesh/DevPulse",
+      liveUrl: "https://devpulselite.vercel.app/",
+      linkedin: "https://lnkd.in/p/g4qRmngp",
+      category: "full",
+    },
+    {
       id: "drone",
       title: "DIY Drone Build",
       description: "Designed and built a custom drone as a hands-on project driven by my passion for flying drones and exploring electronics. Gained practical experience in drone assembly, component selection, motor and ESC integration, LiPo battery systems, flight controller configuration, and troubleshooting while learning the fundamentals of FPV flight.",
