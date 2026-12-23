@@ -4,7 +4,7 @@ export const portfolioData = {
     // role: "Full-Stack & AI Engineer",
     tagline: "Building premium digital interfaces and intelligent web experiences.",
     intro: "I design and develop premium, minimalistic, and highly interactive web applications that blend modern design aesthetics with state-of-the-art AI systems. Beyond tech, I’m also passionate about music production and sound design.",
-    resumeUrl: "Resume V3.pdf",
+    resumeUrl: "Resume V4.pdf",
     socials: {
       github: "https://github.com/Puveesh",
       linkedin: "https://linkedin.com/in/puveesh-keshav-m-24475b309",
